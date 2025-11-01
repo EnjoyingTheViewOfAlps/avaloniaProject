@@ -1,0 +1,55 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Typography_Programm.WorkerNavWindow"
+        Title="Worker Navigation">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="5*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center" Orientation="Horizontal">
+            <Button x:Name="btnAllOrders" Margin="15 0 15 0" Content="All Orders" Width="120"/>
+            <Button x:Name="btnMyOrders" Margin="15 0 15 0" Content="My Orders" Width="120"/>
+            <Button x:Name="btnViewUsers" Margin="15 0 15 0" Content="Users" Width="120"/>
+            <Button x:Name="btnViewResources" Margin="15 0 15 0" Content="Resources" Width="120"/>
+        </StackPanel>
+
+        <Grid Grid.Row="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0" Background="#DC2626">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                
+                <TextBlock x:Name="txtWelcome" 
+                          Grid.Column="0"
+                          Text="Hello, Worker"
+                          Foreground="White"
+                          FontSize="16"
+                          FontWeight="Bold"
+                          VerticalAlignment="Center"/>
+                          
+                <Button x:Name="btnLogout"
+                        Grid.Column="1"
+                        Content="Logout"
+                        Background="Transparent"
+                        Foreground="White"
+                        BorderBrush="White"
+                        BorderThickness="1"
+                        Padding="15 5"
+                        Click="btnLogout_click"/>
+            </Grid>
+            <ContentControl x:Name="MainContentControl" Grid.Row="1"/>
+        </Grid>
+    </Grid>
+</Window>

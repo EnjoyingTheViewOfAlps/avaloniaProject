@@ -1,0 +1,131 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Typography_Programm.CreateOrderPage">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" 
+                   Text="Create New Order"
+                   FontSize="20"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="0 0 0 20"/>
+
+        <StackPanel Grid.Row="1" Spacing="15">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                
+                <TextBlock Grid.Column="0" 
+                          Text="Description:"
+                          VerticalAlignment="Center"
+                          FontWeight="SemiBold"/>
+                
+                <TextBox Grid.Column="1"
+                         x:Name="txtDescription"
+                         Height="60"
+                         TextWrapping="Wrap"
+                         AcceptsReturn="True"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                
+                <TextBlock Grid.Column="0" 
+                          Text="Work Type:"
+                          VerticalAlignment="Center"
+                          FontWeight="SemiBold"/>
+                
+                <ComboBox Grid.Column="1"
+                          x:Name="cmbWorkType"
+                          ItemsSource="{Binding WorkType}"
+                          DisplayMemberBinding="{Binding Name}"
+                          Height="35"
+                          Width="150"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                
+                <TextBlock Grid.Column="0" 
+                          Text="Additional Services:"
+                          VerticalAlignment="Top"
+                          FontWeight="SemiBold"/>
+                
+                <StackPanel Grid.Column="1" Spacing="10" Orientation="Horizontal">
+                    <CheckBox x:Name="chkCutting" Foreground="black" Content="Cutting"/>
+                    <CheckBox x:Name="chkLamination" Foreground="black" Content="Lamination"/>
+                    <CheckBox x:Name="chkBinding" Foreground="black" Content="Binding"/>
+                </StackPanel>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                
+                <TextBlock Grid.Column="0" 
+                          Text="Total Cost:"
+                          VerticalAlignment="Center"
+                          FontWeight="SemiBold"/>
+                
+                <TextBlock Grid.Column="1"
+                         x:Name="txtTotalCost"
+                         VerticalAlignment="Center"
+                         FontSize="16"
+                         FontWeight="Bold"
+                         Text="0"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                
+                <TextBlock Grid.Column="0" 
+                          Text="Deadline:"
+                          VerticalAlignment="Center"
+                          FontWeight="SemiBold"/>
+                
+                <DatePicker Grid.Column="1"
+                            x:Name="dpDeadline"
+                            Height="35"/>
+            </Grid>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" 
+                    Orientation="Horizontal" 
+                    HorizontalAlignment="Center"
+                    Spacing="20"
+                    Margin="0 20 0 0">
+            
+            <Button x:Name="btnCreate" 
+                    Content="Create Order" 
+                    Click="btnCreate_Click"
+                    Width="120"/>
+            
+            <Button x:Name="btnCancel"
+                    Content="Cancel" 
+                    Click="btnCancel_Click"
+                    Width="120"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

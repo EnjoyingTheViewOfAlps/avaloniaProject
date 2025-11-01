@@ -1,0 +1,80 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="Typography_Programm.Views.EditResourceWindow"
+        Title="Edit Resource"
+        Width="400"
+        Height="500"
+        WindowStartupLocation="CenterOwner">
+    
+    <Grid Margin="20">
+        <StackPanel Spacing="15">
+            <TextBlock Text="Edit Resource"
+                      FontSize="18"
+                      FontWeight="Bold"
+                      HorizontalAlignment="Center"
+                      Margin="0 0 0 10"/>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Name:" VerticalAlignment="Center"/>
+                <TextBox Grid.Column="1" x:Name="txtName" Height="35"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Current Qty:" VerticalAlignment="Center"/>
+                <TextBox Grid.Column="1" x:Name="txtCurrentQuantity" Height="35"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Min Qty:" VerticalAlignment="Center"/>
+                <TextBox Grid.Column="1" x:Name="txtMinQuantity" Height="35"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Cost:" VerticalAlignment="Center"/>
+                <TextBox Grid.Column="1" x:Name="txtCost" Height="35"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Order Date:" VerticalAlignment="Center"/>
+                <DatePicker Grid.Column="1" x:Name="dpOrderDate" Height="35"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Expiration Date:" VerticalAlignment="Center"/>
+                <DatePicker Grid.Column="1" x:Name="dpExpirationDate" Height="35"/>
+            </Grid>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="20" Margin="0 20 0 0">
+                <Button x:Name="btnSave" Content="Save" Click="btnSave_Click" Width="80"/>
+                <Button x:Name="btnCancel" Content="Cancel" Click="btnCancel_Click" Width="80"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

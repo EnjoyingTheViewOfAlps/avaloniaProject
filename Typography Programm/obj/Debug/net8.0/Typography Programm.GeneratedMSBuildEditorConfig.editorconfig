@@ -1,0 +1,97 @@
+is_global = true
+build_property.AvaloniaNameGeneratorIsEnabled = true
+build_property.AvaloniaNameGeneratorBehavior = InitializeComponent
+build_property.AvaloniaNameGeneratorDefaultFieldModifier = internal
+build_property.AvaloniaNameGeneratorFilterByPath = *
+build_property.AvaloniaNameGeneratorFilterByNamespace = *
+build_property.AvaloniaNameGeneratorViewFileNamingStrategy = NamespaceAndClassName
+build_property.AvaloniaNameGeneratorAttachDevTools = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Typography_Programm
+build_property.ProjectDir = C:\Users\пк\source\repos\Typography Programm\Typography Programm\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/App.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Pages/AddResourceWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Pages/AuthPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Pages/CreateOrderPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Pages/OrdersPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Pages/RegPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Pages/ResourcesPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Pages/UsersPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Pages/WorkerOrdersPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/AcceptOrderWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/AddOrderWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/AddUserWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/AdminNavWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/BindingStageWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/ClientNavWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/CuttingStageWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/DesignStageWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/EditOrderWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/EditResourceWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/EditUserWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/LaminationStageWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/MainWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/OrderResourcesWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/PrintStageWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/пк/source/repos/Typography Programm/Typography Programm/Views/WorkerNavWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

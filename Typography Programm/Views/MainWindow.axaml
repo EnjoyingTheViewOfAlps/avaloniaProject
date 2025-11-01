@@ -1,0 +1,24 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Typography_Programm.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Typography_Programm.Views.MainWindow"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="Typography_Programm">
+
+        <Grid>
+            <Grid.RowDefinitions>
+				<RowDefinition Height="1*"/>
+                <RowDefinition Height="5*"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center" Orientation="Horizontal">
+			    <Button x:Name="btnAuth" Margin="0 0 25 0" Click="btnAuth_Click" Content="Authorize"></Button>
+			    <Button x:Name="btnReg" Margin="25 0 0 0" Click="btnReg_Click" Content="Register"></Button>
+		    </StackPanel>
+
+            <ContentControl x:Name="MainContentControl" Grid.Row="1"/>
+        </Grid>
+</Window>

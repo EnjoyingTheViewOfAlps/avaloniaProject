@@ -1,0 +1,38 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="Typography_Programm.Views.BindingStageWindow"
+        Title="Binding Stage"
+        Width="450"
+        Height="400"
+        WindowStartupLocation="CenterOwner">
+    
+    <Grid Margin="20">
+        <StackPanel Spacing="15">
+            <TextBlock Text="Binding Stage Completion"
+                      FontSize="18"
+                      FontWeight="Bold"
+                      HorizontalAlignment="Center"/>
+            
+            <TextBlock x:Name="txtOrderInfo" TextWrapping="Wrap" TextAlignment="Center" Margin="0 0 0 10"/>
+            
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Binding Usage:" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <TextBox Grid.Column="1" x:Name="txtBindingUsage" Height="35" Text="0"/>
+            </Grid>
+            
+            <TextBlock x:Name="txtResourceInfo" TextWrapping="Wrap" Foreground="Gray" FontSize="12"/>
+            
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="20" Margin="0 20 0 0">
+                <Button x:Name="btnComplete" Content="Complete Binding" Click="btnComplete_Click" Width="120"/>
+                <Button x:Name="btnCancel" Content="Cancel" Click="btnCancel_Click" Width="80"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

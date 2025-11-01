@@ -1,0 +1,62 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="Typography_Programm.Views.AcceptOrderWindow"
+        Title="Accept Order"
+        Width="500"
+        Height="400"
+        WindowStartupLocation="CenterOwner">
+    
+    <Grid Margin="20">
+        <StackPanel Spacing="15">
+            <TextBlock Text="Order Details"
+                      FontSize="18"
+                      FontWeight="Bold"
+                      HorizontalAlignment="Center"
+                      Margin="0 0 0 10"/>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Description:" VerticalAlignment="Top" FontWeight="SemiBold"/>
+                <TextBlock Grid.Column="1" x:Name="txtDescription" TextWrapping="Wrap" MaxHeight="100"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Work Type:" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <TextBlock Grid.Column="1" x:Name="txtWorkType"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Total Cost:" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <TextBlock Grid.Column="1" x:Name="txtTotalCost"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Deadline:" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <TextBlock Grid.Column="1" x:Name="txtDeadline"/>
+            </Grid>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="20" Margin="0 20 0 0">
+                <Button x:Name="btnAccept" Content="Accept Order" Click="btnAccept_Click" Width="100"/>
+                <Button x:Name="btnCancel" Content="Cancel" Click="btnCancel_Click" Width="80"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

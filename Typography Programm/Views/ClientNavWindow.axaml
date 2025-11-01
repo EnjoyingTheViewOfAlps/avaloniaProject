@@ -1,0 +1,47 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Typography_Programm.ClientNavWindow"
+        Title="ClientNavWindow">
+        <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="5*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center" Orientation="Horizontal">
+            <Button x:Name="btnCreateOrder" Margin="0 0 25 0" Click="btnCreateOrder_click" Content="Create Order"></Button>
+            <Button x:Name="btnViewOrders" Margin="25 0 0 0" Click="btnShowOrders_click" Content="My Orders"></Button>
+        </StackPanel>
+
+        <Grid Grid.Row="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0" Background="#DC2626">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                
+                <TextBlock x:Name="txtWelcome" Grid.Column="0" 
+                          Text="Hello, User"
+                          Foreground="White"
+                          FontSize="16"
+                          FontWeight="Bold"
+                          VerticalAlignment="Center"/>
+                          
+                <Button x:Name="btnLogout"
+                        Grid.Column="1"
+                        Content="Logout"
+                        Click="btnLogout_click"
+                        BorderBrush="white"/>
+            </Grid>
+            <ContentControl x:Name="MainContentControl" Grid.Row="1"/>
+        </Grid>
+    </Grid>
+</Window>

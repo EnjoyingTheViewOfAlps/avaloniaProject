@@ -1,0 +1,64 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d"
+             x:Class="Typography_Programm.OrdersPage"
+             Width="1200" Height="450">
+    
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" 
+                   Text="Orders"
+                   FontSize="20"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="0 0 0 20"/>
+
+        <DataGrid Grid.Row="1"
+                  x:Name="ordersGrid"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="200"/>
+                <DataGridTextColumn Header="Work Type" Binding="{Binding WorkTypeName}" Width="100"/>
+                <DataGridTextColumn Header="Total Cost" Binding="{Binding TotalCost, StringFormat='{}{0:C}'}" Width="80"/>
+                <DataGridTextColumn Header="Created Date" Binding="{Binding CreatedDate, StringFormat='{}{0:dd.MM.yyyy}'}" Width="100"/>
+                <DataGridTextColumn Header="Deadline" Binding="{Binding Deadline, StringFormat='{}{0:dd.MM.yyyy}'}" Width="100"/>
+                <DataGridTextColumn Header="Current Status" Binding="{Binding CurrentStatus}" Width="120"/>
+                
+                <DataGridTemplateColumn Header="Actions" Width="200">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" Spacing="5">
+                                <Button x:Name="btnAccept" 
+                                        Content="Accept" 
+                                        Click="btnAccept_Click"
+                                        Width="60"
+                                        Tag="{Binding Id}"
+                                        IsVisible="{Binding CanAccept}"/>
+                                <Button x:Name="btnEdit" 
+                                        Content="Edit" 
+                                        Click="btnEdit_Click"
+                                        Width="60"
+                                        Tag="{Binding Id}"
+                                        IsVisible="{Binding CanEdit}"/>
+                                <Button x:Name="btnDelete" 
+                                        Content="Delete" 
+                                        Click="btnDelete_Click"
+                                        Width="60"
+                                        Tag="{Binding Id}"
+                                        IsVisible="{Binding CanDelete}"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>

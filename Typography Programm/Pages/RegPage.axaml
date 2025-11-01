@@ -1,0 +1,36 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Typography_Programm.RegPage">
+    
+    <Grid>
+		<Grid.RowDefinitions>
+			<RowDefinition Height="4*"/>
+			<RowDefinition/>
+		</Grid.RowDefinitions>
+		<Grid.ColumnDefinitions>
+			<ColumnDefinition/>
+			<ColumnDefinition/>
+		</Grid.ColumnDefinitions>
+
+		<StackPanel Grid.Row="0" Grid.Column="0" Width="250" VerticalAlignment="Center" HorizontalAlignment="Center">
+			<TextBlock>Last Name</TextBlock>
+			<TextBox x:Name="secondName" Margin="0 0 0 30"/>
+			<TextBlock>Name</TextBlock>
+			<TextBox x:Name="firstName" Margin="0 0 0 30"/>
+			<TextBlock>Surname</TextBlock>
+			<TextBox x:Name="surName"/>
+		</StackPanel>
+		<StackPanel Grid.Row="0" Grid.Column="1" Width="250" VerticalAlignment="Center" HorizontalAlignment="Center">
+			<TextBlock>Email</TextBlock>
+			<TextBox x:Name="Email" Margin="0 0 0 30"/>
+			<TextBlock>Phone Number</TextBlock>
+			<TextBox x:Name="phoneNumber" Margin="0 0 0 30"/>
+			<TextBlock>Password</TextBlock>
+			<TextBox x:Name="passWord"/>
+		</StackPanel>
+		<Button Grid.Row="1" Grid.ColumnSpan="2" x:Name="RegBtn" Content="Regestration" HorizontalAlignment="Center" VerticalAlignment="Center" Click="btnReg_Click"/>
+    </Grid>
+</UserControl>

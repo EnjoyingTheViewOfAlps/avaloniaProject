@@ -1,0 +1,84 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="Typography_Programm.Views.AddOrderWindow"
+        Title="Add New Order"
+        Width="500"
+        Height="550"
+        WindowStartupLocation="CenterOwner">
+    
+    <Grid Margin="20">
+        <StackPanel Spacing="15">
+            <TextBlock Text="Add New Order"
+                      FontSize="18"
+                      FontWeight="Bold"
+                      HorizontalAlignment="Center"
+                      Margin="0 0 0 10"/>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Description:" VerticalAlignment="Top" FontWeight="SemiBold"/>
+                <TextBox Grid.Column="1" x:Name="txtDescription" Height="60" TextWrapping="Wrap" AcceptsReturn="True"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Work Type:" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <ComboBox Grid.Column="1" x:Name="cmbWorkType" Height="35" DisplayMemberBinding="{Binding Name}"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Services:" VerticalAlignment="Top" FontWeight="SemiBold"/>
+                <StackPanel Grid.Column="1" Spacing="10" Orientation="Horizontal">
+                    <CheckBox x:Name="chkCutting" Content="Cutting"/>
+                    <CheckBox x:Name="chkLamination" Content="Lamination"/>
+                    <CheckBox x:Name="chkBinding" Content="Binding"/>
+                </StackPanel>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Total Cost:" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <TextBlock Grid.Column="1" x:Name="txtTotalCost" VerticalAlignment="Center" FontWeight="Bold" FontSize="14"/>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Deadline:" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <DatePicker Grid.Column="1" x:Name="dpDeadline" Height="35"/>
+            </Grid>
+
+            <Grid x:Name="clientGrid" IsVisible="False">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <TextBlock Grid.Column="0" Text="Client:" VerticalAlignment="Center" FontWeight="SemiBold"/>
+                <ComboBox Grid.Column="1" x:Name="cmbClient" Height="35" DisplayMemberBinding="{Binding LastName}"/>
+            </Grid>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="20" Margin="0 20 0 0">
+                <Button x:Name="btnSave" Content="Save" Click="btnSave_Click" Width="80"/>
+                <Button x:Name="btnCancel" Content="Cancel" Click="btnCancel_Click" Width="80"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>
